@@ -170,6 +170,7 @@
 #include <DOM/Chart/IChartDataPointLevel.h>
 #include <DOM/Chart/IDataLabelFormat.h>
 #include <DOM/Chart/IDataLabel.h>
+#include <DOM/Chart/ICachedChartValue.h>
 #include <DOM/Chart/ErrorBarValueType.h>
 #include <DOM/Chart/IErrorBarsFormat.h>
 #include <DOM/Chart/IDataSourceTypeForErrorBarsCustomValues.h>
@@ -483,3 +484,4 @@
 #include <LowCode/ForEach.h>
 #include <LowCode/Convert.h>
 #include <LowCode/Merger.h>
+#include <LowCode/Compress.h>

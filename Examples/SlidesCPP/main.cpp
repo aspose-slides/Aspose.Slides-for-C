@@ -131,6 +131,8 @@ int main(int argc, const char argv[])
         ForEachPortion();
         ConvertToImage();
         MergerExample();
+        CompressPresentation();
+        CompressImages();
 
 #pragma endregion
 
@@ -431,6 +433,10 @@ int main(int argc, const char argv[])
         ImportingChartsFromExcelExample();
         TitleLegendChartExample();
         EmbeddedWorkbookTypeExample();
+        CachedChartValueExample();
+        CachedValueExample();
+        LabelShapeTypeExample();
+        RefreshDataExample();
 #pragma endregion
 
 #pragma region ManageAutoShapes	
@@ -516,6 +522,7 @@ int main(int argc, const char argv[])
         ShapePathPointsExample();
         ShapeVisualBoundsExample();
         SolidFillSchemeColorExample();
+        VideoVolumeValueExample();
 
 #pragma endregion
 
@@ -641,6 +648,8 @@ int main(int argc, const char argv[])
         GetFontsSlideSubstitution();
         SpellCheckExample();
         RenderParagraphExample();
+        PreferRegisteredFontsOverEmbedded();
+        GetTextRectExample();
 #pragma endregion
 
 #pragma region Views

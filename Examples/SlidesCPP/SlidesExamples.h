@@ -112,6 +112,8 @@ void GetFileFormat();
 void ForEachPortion();
 void ConvertToImage();
 void MergerExample();
+void CompressPresentation();
+void CompressImages();
 #pragma endregion
 
 #pragma region Working with Presentation Document properties
@@ -317,6 +319,7 @@ void BrightnessContrastEffectExample();
 void ShapePathPointsExample();
 void ShapeVisualBoundsExample();
 void SolidFillSchemeColorExample();
+void VideoVolumeValueExample();
 #pragma endregion
 
 #pragma region Working with Charts
@@ -399,6 +402,10 @@ void ExtractExcelDataExample();
 void ImportingChartsFromExcelExample();
 void TitleLegendChartExample();
 void EmbeddedWorkbookTypeExample();
+void CachedChartValueExample();
+void CachedValueExample();
+void LabelShapeTypeExample();
+void RefreshDataExample();
 #pragma endregion
 
 #pragma region ManageAutoShapes	
@@ -593,6 +600,8 @@ void FindTextOptions();
 void GetFontsSlideSubstitution();
 void SpellCheckExample();
 void RenderParagraphExample();
+void PreferRegisteredFontsOverEmbedded();
+void GetTextRectExample();
 #pragma endregion
 
 #pragma region Views

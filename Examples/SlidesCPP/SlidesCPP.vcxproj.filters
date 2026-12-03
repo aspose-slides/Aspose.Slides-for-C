@@ -1509,6 +1509,33 @@
     <ClCompile Include="RenderParagraphExample.cpp">
       <Filter>Source Files\Slides\Shapes\Text</Filter>
     </ClCompile>
+    <ClCompile Include="CachedChartValueExample.cpp">
+      <Filter>Source Files\Slides\Shapes\Charts</Filter>
+    </ClCompile>
+    <ClCompile Include="CachedValueExample.cpp">
+      <Filter>Source Files\Slides\Shapes\Charts</Filter>
+    </ClCompile>
+    <ClCompile Include="LabelShapeTypeExample.cpp">
+      <Filter>Source Files\Slides\Shapes\Charts</Filter>
+    </ClCompile>
+    <ClCompile Include="RefreshDataExample.cpp">
+      <Filter>Source Files\Slides\Shapes\Charts</Filter>
+    </ClCompile>
+    <ClCompile Include="CompressPresentation.cpp">
+      <Filter>Source Files\Presentations\LowCode</Filter>
+    </ClCompile>
+    <ClCompile Include="CompressImages.cpp">
+      <Filter>Source Files\Presentations\LowCode</Filter>
+    </ClCompile>
+    <ClCompile Include="VideoVolumeValueExample.cpp">
+      <Filter>Source Files\Slides\Shapes</Filter>
+    </ClCompile>
+    <ClCompile Include="PreferRegisteredFontsOverEmbedded.cpp">
+      <Filter>Source Files\Slides\Shapes\Text</Filter>
+    </ClCompile>
+    <ClCompile Include="GetTextRectExample.cpp">
+      <Filter>Source Files\Slides\Shapes\Text</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="SlidesExamples.h">
